@@ -1,6 +1,6 @@
 #!/bin/bash
 # Host tests of the Adreno libdrm entry points against a mock of the kernel's SweetGPUClient.
-#   MALI=path/to/mapple_gpu_mali  KERNEL=path/to/xnu_kernel_qcom_common  MESA=path/to/unpacked mesa-26.2.6  test/run-tests.sh
+#   MALI=path/to/mapple_gpu_mali  KERNEL=path/to/xnu_kernel_qcom-common  MESA=path/to/unpacked mesa-26.2.6  test/run-tests.sh
 set -euo pipefail
 : "${MALI:?}" "${KERNEL:?}" "${MESA:?}"
 HERE="$(cd "$(dirname "$0")/.." && pwd)"
